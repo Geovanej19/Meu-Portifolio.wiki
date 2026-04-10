@@ -29,10 +29,6 @@ O projeto consiste no desenvolvimento de um site de portfólio pessoal para apre
 
 O sistema terá como objetivo demonstrar habilidades em desenvolvimento web e organização de projetos.
 
-Atender a demanda por práticas ambientais, sociais e de governo nas escolas 
-Otimizar o uso de recursos escolares através de projetos de reciclagem e compostagem
-Integrar tecnologia ao currículo de ciências e educação ambiental 
-
 
 ## **Equipe do Projeto**
 Geovane: Desenvolvedor
