@@ -84,13 +84,13 @@ Entrega fora do prazo.
 
 ## ** Marcos: ** ##
 
-Planejamento do portfólio – 05/04/2026
-Levantamento de requisitos – 06/04/2026
-Desenvolvimento da estrutura HTML – 08/04/2026
-Desenvolvimento do layout – 12/04/2026
-Inserção dos projetos – 15/04/2026
-Testes do site – 18/04/2026
-Publicação do portfólio – 20/04/2026
+Planejamento do portfólio – 10/04/2026
+Levantamento de requisitos – 11/04/2026
+Desenvolvimento da estrutura HTML – 10/04/2026
+Desenvolvimento do layout – 14/04/2026
+Inserção dos projetos – 17/04/2026
+Testes do site – 19/04/2026
+Publicação do portfólio – 21/04/2026
 
 ## **Patrocinador:**
 
