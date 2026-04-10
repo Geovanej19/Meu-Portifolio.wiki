@@ -33,13 +33,6 @@ Atender a demanda por práticas ambientais, sociais e de governo nas escolas
 Otimizar o uso de recursos escolares através de projetos de reciclagem e compostagem
 Integrar tecnologia ao currículo de ciências e educação ambiental 
 
-## ** Requisitos - Funcionais ** ##
-
-RF01 – O sistema deve apresentar informações sobre o desenvolvedor.
-RF02 – O sistema deve exibir projetos desenvolvidos com descrição e tecnologias utilizadas.
-RF03 – O sistema deve apresentar as tecnologias dominadas pelo desenvolvedor.
-RF04 – O sistema deve disponibilizar formas de contato.
-RF05 – O sistema deve disponibilizar link para o GitHub.
 
 ## **Equipe do Projeto**
 Geovane: Desenvolvedor
